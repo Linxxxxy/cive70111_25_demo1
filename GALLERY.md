@@ -157,3 +157,8 @@ A web app that instantly creates personalised travel itineraries. Enter your cit
 [Job Application Tailor](https://job-jam-genius.lovable.app)
 
 Transform your CV and cover letter for any job in seconds with AI-powered tailoring. Optimize for ATS systems while preserving truthfulness.
+
+## Xiaoyang Lin
+[Play retro-style Tetris online](https://retro-brick-cade.lovable.app)
+
+Play retro-style Tetris online and relive the classic handheld gaming experience. Simple controls, endless fun – a completely free web-based game.
